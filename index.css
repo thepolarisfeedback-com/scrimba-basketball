@@ -1,0 +1,72 @@
+@font-face {
+    font-family: 'Digital-7';
+    src: url('digital.ttf');
+}
+
+body {
+    font-family: 'Digital-7';
+    margin: 0;
+    background: #023A7F;
+}
+
+h3 {
+    color: white;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    margin: 10px 0 0 0;
+}
+
+h1 {
+    margin: 8px;
+    margin-bottom: 10px;
+    font-size: 50px;
+    color: #BA0032;
+    background: black;
+    border-radius: 10px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    text-align: center;
+    align-items: center;
+}
+
+.scores {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    text-align: center;
+    align-items: center;
+}
+
+
+.home {
+    margin: 10px 20px;
+}
+
+.guest {
+    margin: 10px 20px;
+}
+
+button {
+    margin: 2px;
+    padding: 6px;
+    color: orange;
+    font-size: 20px;
+    border-radius: 6px;
+    border: 1px solid orange;
+    background: transparent;
+    font-family: 'Digital-7';
+}
+
+button:hover {
+    color: black;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+#restart {
+    margin: 0;
+}
